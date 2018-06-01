@@ -5,7 +5,7 @@ when running
 import cv2`
 
 Solution:
-`**johnson@DESKTOP-UVQQJ47:~$** sudo apt-get install execstack`
+**johnson@DESKTOP-UVQQJ47:~$** sudo apt-get install execstack
 
 `[sudo] password for johnson:`
 `Reading package lists... Done`
@@ -25,8 +25,8 @@ Solution:
 `Setting up execstack (0.0.20131005-1) ...`
 `Processing triggers for man-db (2.8.3-2) ...`
 
-`**johnson@DESKTOP-UVQQJ47:~$** sudo execstack -c /home/johnson/anaconda3/lib/libopencv_*`
-`**johnson@DESKTOP-UVQQJ47:**~$ sudo apt-get install gtk2.0-0`
+**johnson@DESKTOP-UVQQJ47:~$** sudo execstack -c /home/johnson/anaconda3/lib/libopencv_*
+**johnson@DESKTOP-UVQQJ47:**~$ sudo apt-get install gtk2.0-0
 `Reading package lists... Done`
 `Building dependency tree`
 `Reading state information... Done`
