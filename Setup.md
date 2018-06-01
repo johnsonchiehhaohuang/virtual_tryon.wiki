@@ -6,6 +6,7 @@ import cv2`
 
 Solution: `
 **johnson@DESKTOP-UVQQJ47:~$** sudo apt-get install execstack
+
 [sudo] password for johnson:
 Reading package lists... Done
 Building dependency tree
